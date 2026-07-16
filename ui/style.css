@@ -1,0 +1,153 @@
+/* ==========================================================
+   AI Creative Studio v2.0
+   Premium UI
+========================================================== */
+
+/* ---------- Background ---------- */
+
+body {
+    background: linear-gradient(180deg,#09090f,#0f172a);
+    font-family: Inter, Arial, sans-serif;
+}
+
+/* ---------- Container ---------- */
+
+.gradio-container {
+    max-width: 1550px !important;
+    margin: auto !important;
+    padding: 20px !important;
+}
+
+/* ---------- Cards ---------- */
+
+.block {
+    background: rgba(20,24,36,.95) !important;
+    border: 1px solid #2d3748 !important;
+    border-radius: 18px !important;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35);
+    transition: .25s;
+}
+
+.block:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(124,58,237,.18);
+}
+
+/* ---------- Headings ---------- */
+
+h1{
+    color:white !important;
+    font-weight:800 !important;
+}
+
+h2{
+    color:#f8fafc !important;
+    font-weight:700 !important;
+    margin-bottom:10px !important;
+}
+
+h3{
+    color:white !important;
+}
+
+label{
+    font-weight:600 !important;
+}
+
+/* ---------- Buttons ---------- */
+
+button{
+    border-radius:14px !important;
+    transition:.25s !important;
+    font-weight:700 !important;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+/* Primary */
+
+button.primary{
+    background:linear-gradient(135deg,#6366f1,#9333ea)!important;
+    color:white!important;
+    border:none!important;
+}
+
+button.primary:hover{
+    background:linear-gradient(135deg,#7c3aed,#a855f7)!important;
+}
+
+/* ---------- Textboxes ---------- */
+
+textarea,
+input{
+    border-radius:12px!important;
+    background:#1e293b!important;
+    color:white!important;
+}
+
+/* ---------- Dropdown ---------- */
+
+select{
+    border-radius:12px!important;
+}
+
+/* ---------- Slider ---------- */
+
+input[type="range"]{
+    accent-color:#8b5cf6;
+}
+
+/* ---------- Accordion ---------- */
+
+details{
+    border-radius:14px!important;
+    border:1px solid #374151!important;
+    background:#111827!important;
+    padding:6px!important;
+}
+
+/* ---------- Image ---------- */
+
+img{
+    border-radius:16px!important;
+}
+
+/* ---------- Gallery ---------- */
+
+.gallery{
+    gap:12px!important;
+}
+
+.gallery img{
+    border-radius:14px!important;
+    transition:.25s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ---------- File ---------- */
+
+.file-preview{
+    border-radius:12px!important;
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#7c3aed;
+    border-radius:20px;
+}
+
+/* ---------- Footer ---------- */
+
+footer{
+    display:none!important;
+}
